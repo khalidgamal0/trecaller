@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "111918636318",
+    "project_id": "me-hop",
+    "storage_bucket": "me-hop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111918636318:android:46fb524d01f95ac2ab3d0f",
+        "android_client_info": {
+          "package_name": "com.youssefelbedwehy.manho"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "111918636318-dare3gsl4biehe5u97e3ulkqhoqreql9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.youssefelbedwehy.manho",
+            "certificate_hash": "354ffddc41d5104dccfc5b235d62ca1a3ec82695"
+          }
+        },
+        {
+          "client_id": "111918636318-vs0sb1ucg5e56cb2t2nsl5n6h31ditrc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkw7AwawPn0IB_AdIJVGCkzkr4Afv53B4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "111918636318-d88m38kcbd12pc9jou08h4tt8ginuku0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "111918636318-5hkfhigv6allm1pja4if0hrdjj64csah.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.youssefelbedwehy.manho"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
